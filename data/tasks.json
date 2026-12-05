@@ -915,6 +915,10 @@
         {
           "expense_id": "EXP_0077",
           "expected_quantity": 1.0
+        },
+        {
+          "expense_id": "EXP_0078",
+          "expected_quantity": 1.0
         }
       ],
       "icon_key": "mason-service",
@@ -925,7 +929,7 @@
       "progress": 0,
       "source_refs": [],
       "created_at": "2026-11-10 18:52:11",
-      "updated_at": "2026-12-04 22:34:01"
+      "updated_at": "2026-12-04 22:39:21"
     },
     {
       "id": "TASK_0134",
@@ -1218,5 +1222,5 @@
       "updated_at": "2026-12-04 22:34:01"
     }
   ],
-  "updated_at": "2026-12-04 22:34:41"
+  "updated_at": "2026-12-04 22:39:21"
 }
